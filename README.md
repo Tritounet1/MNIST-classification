@@ -2,7 +2,7 @@
 
 ## Explain neural network
 
-- 1 output layer :
+- 1 input layer :
 
 - 2 hidden layer :
 
